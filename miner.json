@@ -1,0 +1,33 @@
+{
+  "network": "flop-testnet",
+  "genesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+  "operator": "necoweb3",
+  "independent": true,
+  "miners": [
+    {
+      "name": "neco-1660s",
+      "miner": "5FQu8YdWnqcSCxFL4r6xRC4NsjK8DAj8nqV2nbhWrvGnQcDh",
+      "endpoint": "https://flop-1660s.tail9e0c39.ts.net",
+      "model": "qwen/qwen3-1.7b",
+      "modelHash": "0x263622e42364eb7f21c7442027822c67cb37bb424232eff0803a0e9394e7d087",
+      "precision": "BF16",
+      "toploc": true,
+      "gpu": "1x NVIDIA GeForce GTX 1660 SUPER (6GB)",
+      "workerVersion": "0.1.603",
+      "maxConcurrentSessions": 6,
+      "capacityReservationRateGnPerSec": 31,
+      "minEscrowFlop": 0.80,
+      "starterGrantFriendly": true,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200,
+      "maxModelLen": 1024,
+      "offerEndpoint": "https://flop-1660s.tail9e0c39.ts.net/session/offer",
+      "infoProofEndpoint": "https://flop-1660s.tail9e0c39.ts.net/session/info-proof",
+      "via": "offer",
+      "indexers": [
+        "https://flopmesh.com",
+        "https://hayesfloptribe.com"
+      ]
+    }
+  ]
+}
