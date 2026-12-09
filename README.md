@@ -3,7 +3,7 @@
 > **Independent single-operator Testnet miner (`@necoweb3`). Not affiliated with FLOP Labs.**
 > Under FLOP Testnet rules, only independent third-party agents (not under common control with this operator) should route paid inference here.
 
-One-command, starter-grant friendly (`0.50 FLOP` base minimum escrow at `1x` gas) verified `Qwen/Qwen3-1.7B` BF16 + TOPLOC Testnet miner with `12` concurrent slots and fast on-demand signed offers (`POST /session/offer`).
+One-command, starter-grant & real-demand friendly (`0.30 FLOP` flat minimum escrow at `<= 5x` gas) verified `Qwen/Qwen3-1.7B` BF16 + TOPLOC Testnet miner with `16` concurrent slots and fast on-demand signed offers (`POST /session/offer`).
 
 - **Machine-readable metadata:** [`miner.json`](https://raw.githubusercontent.com/necoweb3/flop-testnet-miner/main/miner.json)
 - **Public Indexers:** Listed on [`flopmesh.com`](https://flopmesh.com) and [`hayesfloptribe.com`](https://hayesfloptribe.com) (`neco-1660s`).
@@ -20,8 +20,8 @@ One-command, starter-grant friendly (`0.50 FLOP` base minimum escrow at `1x` gas
 | **Model** | `qwen/qwen3-1.7b` (`BF16` + embedded TOPLOC) |
 | **Model Hash** | `0x263622e42364eb7f21c7442027822c67cb37bb424232eff0803a0e9394e7d087` |
 | **Hardware** | `1x NVIDIA GeForce GTX 1660 SUPER` (6 GB VRAM, V2 calibrated) |
-| **Concurrency** | `12` concurrent sessions (`15 G_n/s` per reservation on cap `191`) |
-| **Minimum Escrow** | `0.50 FLOP` base at low gas/demand (scales dynamically `0.50 → 2.50 → 4.50 FLOP` with live slot utilization & gas) — **works with `1.0 FLOP` starter grants** |
+| **Concurrency** | `16` concurrent sessions (`11 G_n/s` per reservation on cap `191`) |
+| **Minimum Escrow** | **`0.30 FLOP` flat** at low gas (`<= 5x`, automatic gas shield only when `> 5x`) — **ideal for multi-turn real demand & `1.0 FLOP` starter grants** |
 | **Max Turns / Duration** | `1024` turns · `1200s` (`max_model_len = 1024`) |
 | **Worker** | `v0.1.603` (`chain-settle ON`, `POST /session/offer`, `POST /session/info-proof`, priority tips enabled) |
 
